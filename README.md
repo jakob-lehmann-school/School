@@ -1,4 +1,2 @@
 # School
-Testing for first merge
-Test 2
-Data Visualisation in BI
+Let's figure out the merge
